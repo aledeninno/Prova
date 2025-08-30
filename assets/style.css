@@ -1,0 +1,101 @@
+/* ===== Variabili ===== */
+:root {
+  --bg: #0b1020;
+  --surface: #121a2f;
+  --text: #e8ecf1;
+  --muted: #a8b3c1;
+  --primary: #4cc9f0;
+  --accent: #c77dff;
+  --ok: #2bd576;
+  --danger: #ff6b6b;
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+@media (prefers-color-scheme: light) {
+  :root { --bg: #f7f9fc; --surface: #ffffff; --text: #121a2f; --muted:#637185; }
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg); color: var(--text); line-height: 1.6;
+}
+img { max-width: 100%; display: block; border-radius: var(--radius); }
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container { width: min(1100px, 92%); margin: 0 auto; }
+.two-col { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; align-items: center; }
+@media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+
+.section { padding: 64px 0; }
+.section.alt { background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(0,0,0,.05)); }
+
+/* ===== Accessibilità ===== */
+.skip-link { position: absolute; left: -999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.skip-link:focus { left: 1rem; top: 1rem; width: auto; height: auto; background: var(--surface); color: var(--text); padding: .5rem 1rem; border-radius: .5rem; box-shadow: var(--shadow); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
+
+/* ===== Header & Nav ===== */
+.site-header { position: sticky; top: 0; backdrop-filter: saturate(180%) blur(10px); background: rgba(18,26,47,.6); border-bottom: 1px solid rgba(255,255,255,.06); z-index: 100; }
+.nav { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: 1rem; width: min(1100px, 92%); margin: 0 auto; padding: .6rem 0; }
+.logo { font-weight: 800; letter-spacing: .08em; color: var(--text); }
+.menu { list-style: none; display: flex; gap: 1rem; margin: 0; padding: 0; }
+.menu a { color: var(--text); opacity: .9; }
+.theme-toggle, .nav-toggle { background: var(--surface); color: var(--text); border: 1px solid rgba(255,255,255,.1); padding: .5rem .7rem; border-radius: 8px; box-shadow: var(--shadow); cursor: pointer; }
+.nav-toggle { display: none; }
+@media (max-width: 800px) {
+  .menu { display: none; position: absolute; right: 4%; top: 56px; background: var(--surface); padding: .8rem; border-radius: var(--radius); box-shadow: var(--shadow); flex-direction: column; }
+  .nav-toggle { display: inline-block; }
+  .menu.open { display: flex; }
+}
+
+/* ===== Hero ===== */
+.hero { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; align-items: center; padding: 72px 0; }
+.hero-text h1 { font-size: clamp(2rem, 3.8vw, 3rem); margin: 0 0 .5rem; }
+.highlight { background: linear-gradient(90deg, var(--primary), var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.tagline { color: var(--muted); font-size: 1.1rem; }
+.ctas { display: flex; gap: .8rem; margin-top: 1rem; flex-wrap: wrap; }
+.hero-media img { width: 100%; box-shadow: var(--shadow); }
+
+/* ===== Cards & Grid ===== */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 580px) { .grid { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid rgba(255,255,255,.08); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.card-body { padding: 1rem; }
+
+/* ===== Typo & UI ===== */
+.bullets { padding-left: 1rem; }
+.bullets li { margin: .4rem 0; }
+.tags { display: flex; flex-wrap: wrap; gap: .6rem; }
+.tags span { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); padding: .45rem .7rem; border-radius: 999px; font-size: .95rem; }
+.btn { display: inline-flex; align-items: center; gap: .4rem; padding: .6rem 1rem; border-radius: 10px; border: 1px solid transparent; text-decoration: none; cursor: pointer; white-space: nowrap; }
+.btn.primary { background: linear-gradient(90deg, var(--primary), var(--accent)); color: #0b1020; font-weight: 700; }
+.btn.secondary { background: transparent; border-color: rgba(255,255,255,.2); color: var(--text); }
+.btn.tertiary { background: transparent; border-color: rgba(255,255,255,.12); color: var(--text); }
+.btn[aria-disabled="true"] { opacity: .6; pointer-events: none; }
+
+/* ===== Forms ===== */
+.contact-form { background: var(--surface); padding: 1rem; border: 1px solid rgba(255,255,255,.08); border-radius: var(--radius); box-shadow: var(--shadow); }
+.contact-form label { display: grid; gap: .3rem; margin-bottom: .8rem; font-weight: 600; }
+.contact-form input, .contact-form textarea { padding: .7rem .8rem; border-radius: 10px; border: 1px solid rgba(255,255,255,.18); background: rgba(0,0,0,.15); color: var(--text); }
+.form-note { color: var(--muted); font-size: .9rem; }
+.contact-list { list-style: none; padding: 0; margin: 0 0 1rem; }
+.contact-list li { margin: .4rem 0; }
+
+/* ===== Timeline ===== */
+.timeline { list-style: none; padding: 0; margin: 0; border-left: 2px solid rgba(255,255,255,.12); padding-left: 1rem; }
+.timeline li { margin: 0 0 1.2rem; position: relative; }
+.timeline li::before { content: ''; position: absolute; left: -10px; top: .25rem; width: 10px; height: 10px; background: var(--primary); border-radius: 50%; box-shadow: 0 0 0 3px rgba(76,201,240,.2); }
+.time { color: var(--muted); font-size: .92rem; }
+
+/* ===== Footer ===== */
+.site-footer { border-top: 1px solid rgba(255,255,255,.08); padding: 24px 0; color: var(--muted); background: rgba(0,0,0,.1); }
+.small { font-size: .95rem; }
+
+/* ===== Cookie banner ===== */
+.cookie-banner { position: fixed; inset: auto 1rem 1rem 1rem; background: var(--surface); border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius); padding: .8rem; box-shadow: var(--shadow); display: flex; gap: .8rem; align-items: center; justify-content: space-between; }
+.cookie-banner p { margin: 0; color: var(--muted); }

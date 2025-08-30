@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alessandro De Ninno — Sito personale</title>
+  <meta name="description" content="Portfolio personale di Alessandro De Ninno: progetti IT, esperienza, competenze e contatti." />
+  <link rel="canonical" href="https://example.com/" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Alessandro De Ninno — Sito personale" />
+  <meta property="og:description" content="IT professional orientato all'efficienza operativa. Scopri progetti, competenze e come contattarmi." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:url" content="https://example.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/style.css" as="style" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/script.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alessandro De Ninno",
+    "jobTitle": "IT Professional",
+    "description": "IT professional orientato all'efficienza operativa.",
+    "homeLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Valenzano",
+        "addressCountry": "IT"
+      }
+    },
+    "url": "https://example.com/",
+    "sameAs": [
+      "https://www.linkedin.com/in/tuo-username",
+      "https://github.com/tuo-username"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Principale">
+      <a class="logo" href="#">ADN</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">☰<span class="sr-only">Apri menu</span></button>
+      <ul id="menu" class="menu">
+        <li><a href="#about">Chi sono</a></li>
+        <li><a href="#skills">Competenze</a></li>
+        <li><a href="#projects">Progetti</a></li>
+        <li><a href="#experience">Esperienza</a></li>
+        <li><a href="#contact">Contatti</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Cambia tema" title="Cambia tema">🌓</button>
+    </nav>
+  </header>
+
+  <main id="contenuto">
+    <section class="hero" aria-label="Intro">
+      <div class="hero-text">
+        <h1>Ciao, sono <span class="highlight">Alessandro De Ninno</span></h1>
+        <p class="tagline">IT professional orientato all'<strong>efficienza operativa</strong>.</p>
+        <div class="ctas">
+          <a class="btn primary" href="#" aria-disabled="true">Scarica CV (presto disponibile)</a>
+          <a class="btn secondary" href="#contact">Contattami</a>
+        </div>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-placeholder.png" alt="" />
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Chi sono</h2>
+          <p>Sono un professionista IT con focus su automazione, affidabilità e <em>operational excellence</em>. Mi piace trasformare processi complessi in esperienze semplici e misurabili.</p>
+          <ul class="bullets">
+            <li>✅ Ottimizzazione e <abbr title="Key Performance Indicator">KPI</abbr> chiari</li>
+            <li>✅ Documentazione e <em>runbook</em> ripetibili</li>
+            <li>✅ DevOps, monitoring e feedback continuo</li>
+          </ul>
+        </div>
+        <figure class="portrait">
+          <img src="assets/avatar.png" alt="Ritratto stilizzato di Alessandro" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Competenze</h2>
+        <div class="tags">
+          <span>Automazione</span>
+          <span>CI/CD</span>
+          <span>Monitoring</span>
+          <span>Cloud</span>
+          <span>Scripting</span>
+          <span>ITSM</span>
+          <span>Sicurezza</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Progetti</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="assets/project1.png" alt="Screenshot progetto 1" />
+            <div class="card-body">
+              <h3>Dashboard Operativa</h3>
+              <p>Cruscotto KPI per visibilità in tempo reale su SLA e capacità.</p>
+              <a class="btn tertiary" href="#" aria-disabled="true">Vedi codice</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/project2.png" alt="Screenshot progetto 2" />
+            <div class="card-body">
+              <h3>Automation Toolkit</h3>
+              <p>Script e workflow per ridurre tempi di 
+              provisioning e incident response.</p>
+              <a class="btn tertiary" href="#" aria-disabled="true">Vedi codice</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/project3.png" alt="Screenshot progetto 3" />
+            <div class="card-body">
+              <h3>Monitor & Alerting</h3>
+              <p>Stack di monitoraggio con alert intelligenti per MTTR ridotto.</p>
+              <a class="btn tertiary" href="#" aria-disabled="true">Vedi codice</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section alt">
+      <div class="container">
+        <h2>Esperienza</h2>
+        <ol class="timeline">
+          <li>
+            <div class="time">2023–Presente</div>
+            <div class="event">
+              <h3>IT Specialist</h3>
+              <p>Efficientamento processi, automazioni, osservabilità end‑to‑end.</p>
+            </div>
+          </li>
+          <li>
+            <div class="time">2019–2023</div>
+            <div class="event">
+              <h3>System/DevOps</h3>
+              <p>CI/CD, infrastruttura come codice, container e orchestrazione.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Contatti</h2>
+          <p>Hai un progetto o una domanda? Scrivimi.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:tuo.nome@example.com">tuo.nome@example.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="#">/in/tuo-username</a></li>
+            <li><strong>GitHub:</strong> <a href="#">github.com/tuo-username</a></li>
+            <li><strong>Località:</strong> Valenzano (BA)</li>
+          </ul>
+        </div>
+        <form class="contact-form" method="post" action="mailto:tuo.nome@example.com" enctype="text/plain">
+          <label>Nome
+            <input name="nome" autocomplete="name" required />
+          </label>
+          <label>Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>Messaggio
+            <textarea name="messaggio" rows="6" required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Invia</button>
+          <p class="form-note">L'invio apre il tuo client email.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container small">
+      <p>© <span id="year"></span> Alessandro De Ninno • <a href="#">Privacy</a></p>
+    </div>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Informativa cookie" hidden>
+    <p>Questo sito usa solo cookie tecnici per funzionalità di base. <a href="#">Scopri di più</a>.</p>
+    <button class="btn primary" id="cookie-accept">Ok</button>
+  </div>
+</body>
+</html>
